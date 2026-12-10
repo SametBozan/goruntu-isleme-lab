@@ -1,0 +1,1 @@
+"""Matematiksel Görüntü İşleme Laboratuvarı."""
